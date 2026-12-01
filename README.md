@@ -1,8 +1,8 @@
-# Gezenguz ED Monitor v1.14
+# Gezenguz ED Monitor v1.15
 
 Elite Dangerous companion app — multi-commander journal tracking, exploration, nav route, leaderboards, and more.
 
-[![Version](https://img.shields.io/badge/version-1.14-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
+[![Version](https://img.shields.io/badge/version-1.15-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red.svg)]()
 
 ---

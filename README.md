@@ -1,8 +1,8 @@
-# Gezenguz ED Monitor v1.15
+# Gezenguz ED Monitor v1.16
 
 Elite Dangerous companion app — multi-commander journal tracking, exploration, nav route, leaderboards, and more.
 
-[![Version](https://img.shields.io/badge/version-1.15-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
+[![Version](https://img.shields.io/badge/version-1.16-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red.svg)]()
 
 ---
@@ -21,7 +21,7 @@ Elite Dangerous companion app — multi-commander journal tracking, exploration,
 - **Squadron** — your squadron overview, members, bank and Squadron Carrier
 - **Tech Broker** — module calculator: pick Human/Guardian tech-broker modules and see the total material cost against your current stock, plus the nearest brokers to unlock them; modules you have already unlocked are marked and left out of the requirement
 - **Loadout** — Odyssey suit & weapon planner with per-grade stats and modification effects
-- **Materials "Where to find"** — click any material for its sources, plus crystalline shard / brain tree systems; on-foot (Odyssey) items, components and data now show where to find them too (settlement lockers, devices, planetary sources, data ports with spawn chance, mission rewards)
+- **Materials "Where to find"** — click any material for its sources, plus crystalline shard / brain tree systems; on-foot (Odyssey) items, components and data now show where to find them too (settlement lockers, devices, planetary sources, data ports with spawn chance, mission rewards), and are colour-coded by usefulness (useful / Powerplay / safe to sell) with quick filters
 - **Material watch** — the overlay can show which materials you still need for a saved outfitting or loadout plan (or a custom list), updating live as you collect
 - **Leaderboards** — 38+ categories across all commanders; if you are not in the top 10, your own rank and the gap to the top 10 are shown
 - **Powerplay** — rank/merit tracking with tier-based perk calculator
@@ -35,7 +35,7 @@ Elite Dangerous companion app — multi-commander journal tracking, exploration,
 - **Colonisation helper / reservations** — reserve a quantity of a commodity for a friend's build so they get notified that you're bringing it ("X is helping with N units"); reservations are pure coordination and never alter the official remaining amount
 - **CAPI** — Frontier API integration; signing in is required to use the app (token management in Settings)
 - **Automatic updates** — when a new version is required, the app downloads and installs it itself and restarts (your settings are kept)
-- **ED Settings** — view and edit your Elite Dangerous control binds and graphics settings in one window: browse all keybinds by category with search and spot unbound actions, edit graphics values such as FOV (beyond the in-game limit), and rebind or clear keyboard binds into a new preset so your current controls stay untouched; a backup is made before each change
+- **ED Settings** — view and edit your Elite Dangerous control binds and graphics settings in one window: browse all binds by category with search, each shown with its readable in-game name and context, with a hint if the same input is bound twice in one context; spot unbound actions; edit graphics values such as FOV (beyond the in-game limit, with an out-of-range warning); and rebind or clear keyboard, mouse or joystick binds (including modifiers) into a new preset so your current controls stay untouched; a backup is made before each change
 - **Background running** — optionally start with Windows and minimize to the system tray, so the client keeps monitoring quietly in the background
 - **Data consent & privacy** — a clear first-run notice explains what the app reads (your game journal files) and what it shares with the community, and what it never touches (passwords or sign-in details); you can request deletion of your personal data from Settings
 

@@ -1,8 +1,8 @@
-# Gezenguz ED Monitor v1.17
+# Gezenguz ED Monitor v1.18
 
 Elite Dangerous companion app — multi-commander journal tracking, exploration, nav route, leaderboards, and more.
 
-[![Version](https://img.shields.io/badge/version-1.17-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
+[![Version](https://img.shields.io/badge/version-1.18-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red.svg)]()
 
 ---
@@ -13,7 +13,7 @@ Elite Dangerous companion app — multi-commander journal tracking, exploration,
 - **Multi-commander support** — track multiple commanders with individual data isolation
 - **Exploration tracking** — high-value body detection, exobiology, FSS/DSS data
 - **Nav route** — next systems in route with scoopable star indicators
-- **Mining tracker** — prospector feed, session totals, hotspot data
+- **Mining tracker** — prospector feed, session totals, hotspot data, and community surface mining spots: when you mine on a planet surface your finds are shared anonymously (system, body, coordinates), searchable by commodity and filterable by how many rigs fit, with an overlay arrow and distance meter that guides you back to the exact spot
 - **Outfitting** — ship engineering planner: per-module material and engineer requirements (including Merc Coin modifications and their Merc coin cost), with one-click export to EDSY; it can also use modules you already own (stored or fitted on your other ships) and leave them out of the materials and the engineer route
 - **Ships & Stored Modules** — all your ships with their location, modules and engineering, and all your stored modules with location, transfer cost and value; plus a view of the ship you are currently flying
 - **Pin planner** — a tab in the Engineers window: record the blueprint you pinned at each engineer and see what you can engineer remotely; the Outfitting planner skips that engineering

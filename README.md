@@ -1,8 +1,8 @@
-# Gezenguz ED Monitor v1.18
+# Gezenguz ED Monitor v1.19
 
 Elite Dangerous companion app — multi-commander journal tracking, exploration, nav route, leaderboards, and more.
 
-[![Version](https://img.shields.io/badge/version-1.18-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
+[![Version](https://img.shields.io/badge/version-1.19-orange.svg)](https://github.com/gezenguz1234/Gezenguz-ed-monitor/releases)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red.svg)]()
 
 ---
@@ -10,7 +10,7 @@ Elite Dangerous companion app — multi-commander journal tracking, exploration,
 ## Features
 
 - **Real-time journal monitoring** — automatic detection and processing of Elite Dangerous journal files
-- **Multi-commander support** — track multiple commanders with individual data isolation
+- **Multi-commander support** — track multiple commanders with individual data isolation; if you start playing with a different commander (for example an alt) while the app runs, it keeps their data out of your account and tells you — switch to that commander in Settings to track it separately
 - **Exploration tracking** — high-value body detection, exobiology, FSS/DSS data
 - **Nav route** — next systems in route with scoopable star indicators
 - **Mining tracker** — prospector feed, session totals, hotspot data, and community surface mining spots: when you mine on a planet surface your finds are shared anonymously (system, body, coordinates), searchable by commodity and filterable by how many rigs fit, with an overlay arrow and distance meter that guides you back to the exact spot
@@ -28,7 +28,7 @@ Elite Dangerous companion app — multi-commander journal tracking, exploration,
 - **Community Goals** — progress tracking per commander
 - **HGE sightings** — high-grade emission logging by material
 - **Market prices & trade routes** — commodity tracking across stations, best profit routes, and high-demand goods
-- **Overlay** — in-game HUD overlay with live data, including an on-foot exobiology sampling assistant (live clonal-colony distance meter while collecting samples); click-through when it isn't the active window, so it never steals the cursor or your clicks from the game; open a second overlay with its own view, and choose which modes appear in the overlay menu; a Fleet Carrier mode shows the jump countdown and live cargo loading
+- **Overlay** — in-game HUD overlay with live data, including an on-foot exobiology sampling assistant (live clonal-colony distance meter while collecting samples); click-through when it isn't the active window, so it never steals the cursor or your clicks from the game; open a second overlay with its own view, and choose which modes appear in the overlay menu; a Fleet Carrier mode shows the jump countdown and live cargo loading; a Supercruise Overcharge (SCO) cooldown indicator shows when SCO is recharging and when it is ready to use again
 - **Friends** — find other commanders by name, send/accept friend requests
 - **Avatar** — set a small profile picture shown next to your name (on the main screen and in Friends), visible to everyone after approval
 - **Colonisation** — track your construction projects (system, station, progress, remaining commodities); share projects with friends and see theirs in a focus panel; each required commodity shows how much of it is on your own Fleet Carrier (colour-coded by what is still needed), and you can optionally share your carrier cargo with friends so they see it when helping your build
